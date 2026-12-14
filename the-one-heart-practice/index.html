@@ -323,6 +323,9 @@
   @media (max-width: 767px) { .ohp-search{top:auto;left:auto;bottom:18px;right:12px} }
   /* Beside the Nook and text-size pills there's no room for the word on the narrowest phones */
   @media (max-width: 360px) { .ohp-search span{display:none} }
+  .ohp-chant{position:fixed;top:16px;right:24px;z-index:100;display:flex;align-items:center;min-height:36px;padding:0 16px;border-radius:20px;background:oklch(72% 0.14 50);color:oklch(20% 0.05 30);font:500 15px/1 'DM Sans',system-ui,sans-serif;letter-spacing:0.03em;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,0.35)}
+  .ohp-chant:hover,.ohp-chant:focus-visible{background:oklch(78% 0.13 55)}
+  @media (max-width: 767px) { .ohp-chant{top:8px;right:10px;min-height:30px;padding:0 12px;font-size:14px} }
 </style>
 <template id="__bundler_thumbnail" data-bg-color="#6b2d1e">
   <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
@@ -337,6 +340,7 @@
 </head>
 <body>
 <div id="root"></div>
+<a class="ohp-chant" href="/the-one-heart-practice/chant/" data-pagefind-ignore>&#9834; Sing the chant</a>
 <button class="ohp-search" type="button" data-gsearch-open aria-label="Search the site" title="Search the site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><span>Search</span></button>
 <div id="gsearch-overlay" class="gsearch-overlay hidden" role="dialog" aria-modal="true" aria-label="Search johnrecords.org" data-pagefind-ignore>
   <div class="gsearch-panel">
