@@ -3096,7 +3096,20 @@ function PanelForYou({
     style: {
       fontWeight: 400
     }
-  }, "John Records with Doug Matchett")), React.createElement("div", null, React.createElement("a", {
+  }, "John Records with Doug Matchett")), React.createElement("div", {
+    style: {
+      marginBottom: 6
+    }
+  }, React.createElement("a", {
+    href: "/the-one-heart-practice/chant/",
+    style: {
+      color: p.accent,
+      textDecoration: 'none',
+      letterSpacing: '0.05em',
+      opacity: 0.85,
+      borderBottom: `1px solid ${p.accent}44`
+    }
+  }, "Sing the One Heart chant")), React.createElement("div", null, React.createElement("a", {
     href: "/love-in-action-revised/",
     target: "_blank",
     rel: "noopener",
@@ -3234,7 +3247,20 @@ function PanelForYou({
     style: {
       fontWeight: 400
     }
-  }, "John Records with Doug Matchett")), React.createElement("div", null, React.createElement("a", {
+  }, "John Records with Doug Matchett")), React.createElement("div", {
+    style: {
+      marginBottom: 6
+    }
+  }, React.createElement("a", {
+    href: "/the-one-heart-practice/chant/",
+    style: {
+      color: p.accent,
+      textDecoration: 'none',
+      letterSpacing: '0.05em',
+      opacity: 0.85,
+      borderBottom: `1px solid ${p.accent}44`
+    }
+  }, "Sing the One Heart chant")), React.createElement("div", null, React.createElement("a", {
     href: "/love-in-action-revised/",
     target: "_blank",
     rel: "noopener",

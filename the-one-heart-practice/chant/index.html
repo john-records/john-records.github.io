@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Heart Chant — The One Heart Practice — John Records</title>
+<link rel="canonical" href="https://johnrecords.org/the-one-heart-practice/chant/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="author" content="John Records">
+<meta name="description" content="Sing the One Heart chant: “My heart, our hearts, more hearts, all hearts, One Heart. One Love, One Song, One Heart.” Two recordings to sing along with, the gestures, and free sheet music in C.">
+<meta property="og:title" content="One Heart Chant — The One Heart Practice">
+<meta property="og:description" content="A chant to sing together, from My Heart to One Heart. Two recordings to sing along with, the gestures, and free sheet music.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://johnrecords.org/the-one-heart-practice/chant/">
+<meta property="og:image" content="https://johnrecords.org/assets/plates/oneheart.jpg">
+<meta property="og:image:alt" content="Open palms holding a softly radiant heart.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://johnrecords.org/assets/plates/oneheart.jpg">
+<meta name="twitter:title" content="One Heart Chant — The One Heart Practice">
+<meta name="twitter:description" content="A chant to sing together, from My Heart to One Heart. Two recordings, the gestures, and free sheet music.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicComposition","name":"One Heart","alternateName":"One Heart Chant","url":"https://johnrecords.org/the-one-heart-practice/chant/","composer":{"@type":"Person","name":"John Records","url":"https://johnrecords.org/"},"lyricist":{"@type":"Person","name":"John Records"},"musicalKey":"C major","inLanguage":"en","lyrics":{"@type":"CreativeWork","text":"My heart, our hearts, more hearts, all hearts, One Heart. One Love, One Song, One Heart."},"isPartOf":{"@type":"CreativeWork","name":"The One Heart Practice","url":"https://johnrecords.org/the-one-heart-practice/"},"recordedAs":[{"@type":"MusicRecording","name":"One Heart (short, four times through)","duration":"PT2M0S","byArtist":{"@type":"Person","name":"John Records"},"audio":{"@type":"AudioObject","contentUrl":"https://johnrecords.org/the-one-heart-practice/chant/one-heart-70-short.mp3","encodingFormat":"audio/mpeg"}},{"@type":"MusicRecording","name":"One Heart (long, six times, for gestures)","duration":"PT2M55S","byArtist":{"@type":"Person","name":"John Records"},"audio":{"@type":"AudioObject","contentUrl":"https://johnrecords.org/the-one-heart-practice/chant/one-heart-70-long.mp3","encodingFormat":"audio/mpeg"}}],"isAccessibleForFree":true}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+/* Colours are the One Heart Practice's "For You" panel, so the chant reads as the next page of the practice. */
+:root {
+  color-scheme: dark;
+  --bg: oklch(22% 0.06 25);
+  --bg2: oklch(26% 0.07 22);
+  --ink: oklch(92% 0.03 60);
+  --muted: oklch(78% 0.03 55);
+  --faint: oklch(58% 0.04 40);
+  --line: oklch(36% 0.05 30);
+  --ring: oklch(42% 0.05 35);
+  --accent: oklch(72% 0.14 50);
+  --accent-ink: oklch(20% 0.05 30);
+  --accent-soft: oklch(72% 0.14 50 / 0.14);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { background: var(--bg); }
+body { margin: 0; background: radial-gradient(120% 70% at 50% 0%, var(--bg2), var(--bg) 60%); color: var(--ink);
+  font: 300 17px/1.65 var(--font-body); overflow-x: clip;
+  padding: 0 max(16px, env(safe-area-inset-left, 0px)) 64px max(16px, env(safe-area-inset-right, 0px)); }
+a { color: var(--accent); text-decoration: none; border-bottom: 1px solid oklch(72% 0.14 50 / 0.35); }
+a:hover { border-bottom-color: var(--accent); }
+
+/* Pills, as on the practice page */
+.pills { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 16px; max-width: 720px; margin: 0 auto; }
+.pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(10,6,4,0.68); border: 1px solid rgba(255,255,255,0.13);
+  border-radius: 20px; padding: 8px 14px 8px 12px; color: rgba(255,255,255,0.7); font: 400 13.75px/1 var(--font-body);
+  letter-spacing: 0.04em; cursor: pointer; min-height: 36px; }
+.pill:hover, .pill:focus-visible { color: #fff; background: rgba(10,6,4,0.85); border-bottom-color: rgba(255,255,255,0.13); }
+.pill svg { width: 13px; height: 13px; flex: none; }
+.pill.search { margin-left: auto; appearance: none; }
+
+main { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px; }
+header { text-align: center; padding-top: 36px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.kicker { font: 400 12px/1 var(--font-body); letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); opacity: 0.85; }
+h1 { font: 300 clamp(52px, 13vw, 84px)/1 var(--font-display); margin: 0; letter-spacing: 0.01em; }
+.sub { font: italic 300 clamp(21px, 4.6vw, 26px)/1.3 var(--font-display); color: var(--accent); margin: 0; }
+.lede { color: var(--muted); margin: 6px 0 0; max-width: 46ch; text-wrap: balance; }
+
+/* Stage */
+.stage { background: oklch(18% 0.05 25 / 0.6); border: 1px solid var(--line); border-radius: 22px; padding: 26px 18px 24px;
+  display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.rings { width: 100%; max-width: 300px; aspect-ratio: 1; overflow: visible; }
+.rings .r { fill: none; stroke: var(--ring); stroke-width: 1.5; transform-origin: 100px 100px; transform: scale(0.9);
+  transition: stroke .55s ease, stroke-width .55s ease, opacity .55s ease, transform .7s cubic-bezier(.2,.7,.3,1); }
+.rings .field { fill: var(--accent-soft); stroke: none; opacity: 0; transform-origin: 100px 100px; transform: scale(.85); transition: opacity 1s ease, transform 1.2s ease; }
+.rings .core { fill: var(--accent); opacity: .55; transition: opacity .5s ease; }
+.rings .core-lg { fill: var(--accent); opacity: 0; transition: opacity .6s ease; }
+.rings .pulse { transform-origin: 100px 100px; }
+.rings[data-phase] .core { opacity: 1; }
+.rings[data-phase="0"] .core-lg, .rings[data-phase="7"] .core-lg { opacity: 1; }
+.rings[data-phase="1"] .r1,
+.rings[data-phase="2"] .r1, .rings[data-phase="2"] .r2,
+.rings[data-phase="3"] .r1, .rings[data-phase="3"] .r2, .rings[data-phase="3"] .r3,
+.rings[data-phase="5"] .r1, .rings[data-phase="5"] .r2, .rings[data-phase="5"] .r3,
+.rings[data-phase="6"] .r1 { stroke: var(--accent); stroke-width: 2.5; transform: scale(1); }
+.rings[data-phase="4"] .r { stroke: var(--accent); stroke-width: 3; transform: scale(1); }
+.rings[data-phase="4"] .field, .rings[data-phase="7"] .field { opacity: 1; transform: scale(1); }
+.rings[data-phase="7"] .r { stroke: var(--accent); transform: scale(1); }
+.rings[data-phase="7"] .r1 { stroke-width: 1.75; opacity: .5; }
+.rings[data-phase="7"] .r2 { stroke-width: 2.25; opacity: .65; }
+.rings[data-phase="7"] .r3 { stroke-width: 2.75; opacity: .8; }
+.rings[data-phase="7"] .r4 { stroke-width: 3.25; opacity: 1; }
+.now { min-height: 4.4em; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.now .line { font: 400 clamp(26px, 6.4vw, 36px)/1.2 var(--font-display); text-wrap: balance; }
+.now .w { color: var(--faint); transition: color .25s ease; }
+.now .w.sung { color: var(--muted); }
+.now .w.on { color: var(--accent); }
+.now .where { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* Player */
+.player { display: flex; flex-direction: column; gap: 14px; width: 100%; }
+.choice { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 10px; }
+.choice button { font: inherit; text-align: left; color: var(--ink); background: transparent; border: 1px solid var(--line);
+  border-radius: 14px; padding: 12px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; min-height: 44px; }
+.choice .nm { font-weight: 500; }
+.choice .ds { font-size: 14px; color: var(--muted); line-height: 1.35; }
+.choice button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--accent-soft); }
+.transport { display: flex; align-items: center; gap: 14px; }
+.play { flex: none; width: 58px; height: 58px; border-radius: 50%; border: none; background: var(--accent); color: var(--accent-ink); cursor: pointer; display: grid; place-items: center; }
+.play svg { width: 22px; height: 22px; fill: currentColor; }
+.bar { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.bar input { width: 100%; accent-color: var(--accent); margin: 0; height: 28px; }
+.times { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.msg { font-size: 14px; color: var(--muted); margin: 0; min-height: 1.4em; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Sections */
+section.block { border-top: 1px solid var(--line); padding-top: 26px; display: flex; flex-direction: column; gap: 12px; }
+h2 { font: 400 13px/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--accent); margin: 0; text-align: center; }
+.words p.lyric { font: 400 clamp(24px, 5vw, 30px)/1.45 var(--font-display); margin: 0; text-align: center; text-wrap: balance; }
+.note { color: var(--muted); font-size: 15.5px; margin: 0; text-align: center; max-width: 54ch; align-self: center; }
+.gestures { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.gestures li { display: grid; grid-template-columns: 8.5em minmax(0,1fr); gap: 14px; align-items: baseline; }
+.gestures b { font: italic 400 21px/1.2 var(--font-display); color: var(--ink); text-align: right; }
+.gestures span { color: var(--muted); font-size: 16px; }
+.sheet { background: #fff; border-radius: 10px; padding: 14px 10px; }
+.sheet img { display: block; width: 100%; height: auto; }
+.pdf { text-align: center; margin: 0; font-size: 15.5px; }
+footer { max-width: 720px; margin: 44px auto 0; text-align: center; color: var(--muted); font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+footer .rule { width: 48px; height: 1px; background: var(--accent); opacity: .4; margin: 0 auto 10px; }
+
+@media (max-width: 480px) {
+  .choice { grid-template-columns: minmax(0,1fr); }
+  .gestures li { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .gestures b { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rings .r, .rings .field, .rings .core, .rings .core-lg, .now .w { transition: none; }
+}
+/* site-wide search overlay (Pagefind) */
+.gsearch-overlay{position:fixed; inset:0; z-index:2000; background:rgba(0,0,0,.45);
+  display:flex; align-items:flex-start; justify-content:center; padding:10vh 16px 0}
+.gsearch-overlay.hidden{display:none}
+.gsearch-panel{background:#241511; color:#f3e9df; border-radius:14px; width:100%;
+  max-width:640px; box-shadow:0 20px 60px rgba(0,0,0,.35); padding:14px; max-height:70vh;
+  display:flex; flex-direction:column}
+.gsearch-panel input{width:100%; padding:12px 14px; font-size:20px; font-family:inherit; border:1px solid rgba(255,255,255,0.25);
+  border-radius:10px; background:#241511; color:#f3e9df; box-sizing:border-box}
+.gsearch-results{margin-top:10px; overflow:auto}
+.gsearch-hit{display:block; padding:10px 8px; border-radius:8px; text-decoration:none; color:inherit}
+.gsearch-hit:hover{background:rgba(255,255,255,0.08)}
+.gsearch-hit-title{display:block; font-weight:600; font-size:17.5px}
+.gsearch-hit-excerpt{display:block; font-size:16.25px; color:rgba(243,233,223,0.7); margin-top:2px}
+.gsearch-hit-excerpt mark{background:#ffe082; color:#333; border-radius:3px; padding:0 2px}
+.gsearch-empty{padding:10px 8px; font-size:16.25px; color:rgba(243,233,223,0.7)}
+.gsearch-panel{font-family:var(--font-body)}
+</style>
+</head>
+<body>
+<nav class="pills" aria-label="Site" data-pagefind-ignore>
+  <a class="pill" href="/" aria-label="Return to John's Reading Nook" title="John's Reading Nook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V10"/></svg><span>Nook</span></a>
+  <a class="pill" href="/the-one-heart-practice/" title="The One Heart Practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>The practice</span></a>
+  <button class="pill search" type="button" data-gsearch-open aria-label="Search the site" title="Search the site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg><span>Search</span></button>
+</nav>
+
+<main id="main" data-pagefind-body data-pagefind-meta="title:One Heart Chant">
+  <header>
+    <div class="kicker">The One Heart Practice, sung</div>
+    <h1>One Heart</h1>
+    <p class="sub">A chant to sing together</p>
+    <p class="lede">The chant carries the whole practice in a breath: it begins with my heart, widens through our hearts, more hearts and all hearts, and comes home to One Heart.</p>
+    <p class="lede">Press play, follow the words, and add the gestures as you have learned them. This is just to get you started: feel free to sing your own song, at your own pace.</p>
+  </header>
+
+  <section class="stage" aria-label="Sing along" data-pagefind-ignore>
+    <svg class="rings" id="rings" viewBox="0 0 200 200" role="img" aria-label="Circles that widen from one heart to One Heart, then return">
+      <circle class="field" cx="100" cy="100" r="97"></circle>
+      <circle class="r r4" cx="100" cy="100" r="92"></circle>
+      <circle class="r r3" cx="100" cy="100" r="70"></circle>
+      <circle class="r r2" cx="100" cy="100" r="48"></circle>
+      <circle class="r r1" cx="100" cy="100" r="27"></circle>
+      <g class="pulse" id="pulse">
+        <circle class="core" cx="100" cy="100" r="8"></circle>
+        <circle class="core-lg" cx="100" cy="100" r="11"></circle>
+      </g>
+    </svg>
+    <div class="now" aria-live="off">
+      <div class="line" id="line"></div>
+      <div class="where" id="where">Ready</div>
+    </div>
+    <div class="player" aria-label="Recording">
+      <div class="choice" role="group" aria-label="Choose a length">
+        <button type="button" data-v="short" aria-pressed="true"><span class="nm">Short</span><span class="ds">Four times through, 2:00</span></button>
+        <button type="button" data-v="long" aria-pressed="false"><span class="nm">Long</span><span class="ds">Six times, for gestures, 2:55</span></button>
+      </div>
+      <div class="transport">
+        <button type="button" class="play" id="play" aria-label="Play"><svg id="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"></path></svg></button>
+        <div class="bar">
+          <input type="range" id="seek" min="0" max="120.11" step="0.01" value="0" aria-label="Position in the recording">
+          <div class="times"><span id="cur">0:00</span><span id="dur">2:00</span></div>
+        </div>
+      </div>
+      <p class="msg" id="msg" role="status"></p>
+      <audio id="audio" preload="metadata"></audio>
+    </div>
+  </section>
+
+  <section class="block words" aria-labelledby="h-words">
+    <h2 id="h-words">The words</h2>
+    <p class="lyric">My heart, our hearts, more hearts, all hearts, One Heart.<br>One Love, One Song, One Heart.</p>
+    <p class="note">The circles follow the words: one heart, then a widening circle for each “hearts,” every circle at once on “One Heart,” and back in toward the center on “One Love, One Song,” before the last “One Heart” holds them all.</p>
+  </section>
+
+  <section class="block" aria-labelledby="h-gest">
+    <h2 id="h-gest">With the gestures</h2>
+    <p class="note">The first line follows the movements of the practice. If you are new to them, <a href="/the-one-heart-practice/">the practice</a> walks through each one.</p>
+    <ul class="gestures">
+      <li><b>My heart</b><span>Palms stacked over your heart.</span></li>
+      <li><b>Our hearts</b><span>Hands open outward, as if welcoming someone in.</span></li>
+      <li><b>More hearts</b><span>Hands and arms open wider.</span></li>
+      <li><b>All hearts</b><span>Arms open wide, to include everyone.</span></li>
+      <li><b>One Heart</b><span>Gather all hearts in, and rest in Namaste.</span></li>
+    </ul>
+  </section>
+
+  <section class="block" aria-labelledby="h-score">
+    <h2 id="h-score">Sheet music</h2>
+    <div class="sheet"><img src="one-heart-score-c.png" width="1249" height="412" alt="Sheet music for One Heart in the key of C, gently at 70 beats a minute, repeated four or six times: My heart, our hearts, more hearts, all hearts, One Heart, One Love, One Song, One Heart."></div>
+    <p class="pdf"><a href="one-heart-sheet-music-C.pdf">Download the sheet music (PDF, one page)</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="rule"></div>
+  <div>Words and melody by John Records. Sung by John Records, with recorder and a soft drone. Key of C, 70 beats a minute.</div>
+  <div>Part of <a href="/the-one-heart-practice/">The One Heart Practice</a>, by John Records with Doug Matchett. Offered freely, as a gift.</div>
+</footer>
+<div id="gsearch-overlay" class="gsearch-overlay hidden" role="dialog" aria-modal="true" aria-label="Search johnrecords.org" data-pagefind-ignore>
+  <div class="gsearch-panel">
+    <input id="gsearch-input" type="search" placeholder="Search johnrecords.org… (Esc to close)" autocomplete="off" />
+    <div id="gsearch-results" class="gsearch-results"></div>
+  </div>
+</div>
+<script src="chant.js"></script>
+<script src="/gsearch.js" defer></script>
+</body>
+</html>
